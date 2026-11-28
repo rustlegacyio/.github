@@ -8,7 +8,7 @@
 
 [![Play on s&box](https://img.shields.io/badge/play-s%26box-f2eade?logo=steam&logoColor=white&labelColor=1b1b1b)](https://sbox.game/redfive/rustlegacy)
 [![Website](https://img.shields.io/badge/web-rustlegacy.io-d0452c)](https://rustlegacy.io)
-[![Discord](https://img.shields.io/discord/1558276308176470186?label=discord&logo=discord&logoColor=white&color=5865F2)](https://discord.gg/4ASt3cURrD)
+[![Discord](https://img.shields.io/badge/discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/4ASt3cURrD)
 [![Ko-fi](https://img.shields.io/badge/support-Ko--fi-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/redfive59)
 
 </div>
